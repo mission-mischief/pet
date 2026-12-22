@@ -6,7 +6,7 @@ Covers PetSmart, Petco, and Pet Supplies Plus across the US.
 
 **Live data:** https://mission-mischief.github.io/pet/data/pet.json
 
-**Records:** <!-- RECORD_COUNT_START -->3085<!-- RECORD_COUNT_END -->
+**Records:** <!-- RECORD_COUNT_START -->3084<!-- RECORD_COUNT_END -->
 
 ---
 
